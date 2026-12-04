@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In — EcoRoute</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <script src="../js/icons.js" defer></script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/store.js" defer></script>
+    <script src="../js/ui.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Top Brand Header -->
+      <header class="site-header">
+        <div class="site-header__auth-inner">
+          <a href="../index.html" class="brand-link focus-ring">
+            <img src="../assets/images/logo.png" alt="EcoRoute logo" class="brand-logo" />
+            <div class="brand-text">
+              <span class="text-title-md text-primary">EcoRoute</span>
+              <span class="text-label-sm text-secondary brand-tagline">
+                Every Journey. A Greener Choice.
+              </span>
+            </div>
+          </a>
+
+          <a href="create-account.html" class="btn btn--header-outline focus-ring">
+            <span>Create Account</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="auth-main">
+        <div class="auth-wrap">
+          <section class="auth-card animate-enter">
+            <div class="stack-sm">
+              <h1 class="text-headline-lg--auth text-primary">Welcome Back</h1>
+              <p class="text-body-lg text-secondary">Your smarter, greener commute starts here.</p>
+            </div>
+
+            <form id="login-form" action="dashboard.html" class="stack-xl" novalidate>
+              <!-- Email Address -->
+              <label class="field">
+                <span class="text-label-md text-primary">Email Address</span>
+                <input
+                  id="login-email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="maya.lin@example.com"
+                  class="input input--lg"
+                />
+              </label>
+
+              <!-- Password -->
+              <label class="field">
+                <span class="text-label-md text-primary">Password</span>
+                <div class="input-wrap">
+                  <input
+                    id="login-password"
+                    type="password"
+                    autocomplete="current-password"
+                    required
+                    placeholder="Enter your password"
+                    class="input input--lg input--with-toggle"
+                  />
+                  <button
+                    id="toggle-login-password"
+                    type="button"
+                    data-toggle-target="login-password"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                    class="password-toggle"
+                  >
+                    <i data-lucide="eye" class="icon-20" data-size="20"></i>
+                  </button>
+                </div>
+              </label>
+
+              <!-- Remember Me & Forgot Password -->
+              <div class="row-between">
+                <label class="check-row">
+                  <input id="login-remember" type="checkbox" class="checkbox" />
+                  <span class="text-body-md text-primary">Remember Me</span>
+                </label>
+
+                <a href="forgot-password.html" class="text-label-md inline-link focus-ring">
+                  <span>Forgot Password?</span>
+                </a>
+              </div>
+
+              <!-- Primary CTA -->
+              <button type="submit" class="btn btn--primary btn--lg btn--full">
+                <span>Login</span>
+              </button>
+            </form>
+
+            <div class="pt-xl divider-top text-center">
+              <p class="text-body-md text-secondary">
+                Don&#39;t have an account?
+                <a href="create-account.html" class="text-label-md inline-link ml-xs focus-ring">
+                  <span>Create Account.</span>
+                </a>
+              </p>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!-- Subtle Footer -->
+      <footer class="site-footer">
+        <div class="site-footer__auth-inner">
+          <span class="text-body-sm text-secondary">
+            EcoRoute · Smart Mobility &amp; Sustainable Commute Assistant
+          </span>
+          <span class="text-body-sm text-secondary">Every Journey. A Greener Choice.</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
