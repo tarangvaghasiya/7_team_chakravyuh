@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoRoute — Every Journey. A Greener Choice.</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script src="js/icons.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script src="js/ui.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Top Site Navigation -->
+      <header class="site-header site-header--sticky">
+        <div class="container site-header__inner">
+          <a href="index.html" class="brand-link focus-ring">
+            <img src="assets/images/logo.png" alt="EcoRoute logo" class="brand-logo" />
+            <div class="brand-text">
+              <span class="text-title-md text-primary">EcoRoute</span>
+              <span class="text-label-sm text-secondary brand-tagline">
+                Every Journey. A Greener Choice.
+              </span>
+            </div>
+          </a>
+
+          <nav aria-label="Landing navigation" class="site-nav">
+            <a href="#features" class="site-nav__link site-nav__link--features focus-ring">
+              <span>Explore Features</span>
+            </a>
+            <a
+              href="pages/dashboard.html"
+              class="site-nav__link site-nav__link--dashboard focus-ring"
+            >
+              <span>View Sample Dashboard</span>
+            </a>
+            <a href="pages/commute-setup.html" class="btn btn--primary btn--nav-cta">
+              <span>Get Started</span>
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <!-- Hero Section -->
+        <section class="container landing-hero">
+          <div class="landing-hero__grid">
+            <div class="landing-hero__content stack-xl animate-enter">
+              <div class="pill pill--mint self-start">
+                <i data-lucide="leaf" class="icon-16 text-action" data-size="16"></i>
+                <span>Every Journey. A Greener Choice.</span>
+              </div>
+
+              <h1 class="text-headline-lg text-primary text-balance">
+                Your Daily Commute, Made Smarter.
+              </h1>
+
+              <p class="text-body-lg text-secondary max-w-prose text-pretty">
+                Most people stick to the same commute out of habit, even when rain, traffic, or
+                transit delays make another option faster and cleaner. EcoRoute compares walking,
+                cycling, bus, metro, personal bike, and car in one calm view so you can choose what
+                fits today best.
+              </p>
+
+              <div class="row-wrap pt-xs">
+                <a href="pages/commute-setup.html" class="btn btn--primary">
+                  <i data-lucide="leaf" class="icon-20" data-size="20"></i>
+                  <span>Get Started</span>
+                </a>
+
+                <a href="#features" class="btn btn--secondary">
+                  <span>Explore Features</span>
+                </a>
+              </div>
+
+              <!-- Quick Trust Strip -->
+              <div class="trust-strip">
+                <div class="stack-xs">
+                  <span class="text-headline-md text-forest tabular-nums">6 Modes</span>
+                  <span class="text-body-sm text-secondary">Side-by-side daily comparison</span>
+                </div>
+                <div class="stack-xs">
+                  <span class="text-headline-md text-forest tabular-nums">4 Factors</span>
+                  <span class="text-body-sm text-secondary">Time, cost, effort &amp; CO2</span>
+                </div>
+                <div class="stack-xs">
+                  <span class="text-headline-md text-forest tabular-nums">1 Pick</span>
+                  <span class="text-body-sm text-secondary">Clear Deal of the Day</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="landing-hero__media animate-enter">
+              <div class="landing-hero__media-card">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrBcN88LTg2BmZe86MQjSUhWT7iBNGxGFB3qUc7Vag_4UBBWr2bvImYqMkIxJPT5cjBT33zCvuDjBoAcZTIXNULtin8DaHN359Kb2hmvxdiF6pf0Zfo25s4Ci436QwJEnwqgBxyo45gUpKN_yuJzUex2EWmLshSRMX-mala5SEI6Ncdrjg4zesFDlfm9TwnKkDIUKgJIX-I6CADhSYadpaHVdFFO7oU2wsK_VdEAcR63J73LLsUP"
+                  alt="Illustration of sustainable urban commuting with metro, bicycle, and pedestrian paths"
+                  class="landing-hero__img"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Feature Highlights Section -->
+        <section id="features" class="container features-section">
+          <div class="stack-sm mb-2xl" data-reveal>
+            <h2 class="text-headline-md text-primary">Every decision factor in one glance</h2>
+            <p class="text-body-md text-secondary max-w-prose">
+              EcoRoute balances personal convenience with environmental responsibility—without
+              turning your morning into a spreadsheet.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="card card-interactive stack-md" data-reveal data-reveal-delay="0">
+              <header class="row-between">
+                <h3 class="text-title-md text-primary">Travel Time</h3>
+                <span class="icon-box icon-box--mint">
+                  <i data-lucide="clock" class="icon-20" data-size="20"></i>
+                </span>
+              </header>
+              <p class="text-body-md text-secondary text-pretty">
+                See realistic door-to-door estimates shaped by traffic congestion, rain, and transit
+                headways.
+              </p>
+            </article>
+
+            <article class="card card-interactive stack-md" data-reveal data-reveal-delay="50">
+              <header class="row-between">
+                <h3 class="text-title-md text-primary">Trip Cost</h3>
+                <span class="icon-box icon-box--mint">
+                  <i data-lucide="wallet" class="icon-20" data-size="20"></i>
+                </span>
+              </header>
+              <p class="text-body-md text-secondary text-pretty">
+                Compare transit fares, fuel, and parking per trip so savings add up clearly over
+                every month.
+              </p>
+            </article>
+
+            <article class="card card-interactive stack-md" data-reveal data-reveal-delay="100">
+              <header class="row-between">
+                <h3 class="text-title-md text-primary">Physical Effort</h3>
+                <span class="icon-box icon-box--mint">
+                  <i data-lucide="footprints" class="icon-20" data-size="20"></i>
+                </span>
+              </header>
+              <p class="text-body-md text-secondary text-pretty">
+                Factor in walking distance, elevation, and weather comfort so active commutes feel
+                realistic.
+              </p>
+            </article>
+
+            <article class="card card-interactive stack-md" data-reveal data-reveal-delay="150">
+              <header class="row-between">
+                <h3 class="text-title-md text-primary">Pollution Impact</h3>
+                <span class="icon-box icon-box--mint">
+                  <i data-lucide="wind" class="icon-20" data-size="20"></i>
+                </span>
+              </header>
+              <p class="text-body-md text-secondary text-pretty">
+                Track estimated CO2 emissions avoided and local air quality before choosing your
+                morning route.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container site-footer__inner">
+          <div class="brand-link brand-link--compact">
+            <img
+              src="assets/images/logo.png"
+              alt="EcoRoute logo"
+              class="brand-logo brand-logo--footer"
+            />
+            <span class="text-label-md text-primary">EcoRoute</span>
+            <span class="text-body-sm text-secondary">
+              · Smart Mobility &amp; Sustainable Commute Assistant
+            </span>
+          </div>
+          <span class="text-body-sm text-secondary">Illustrative sample commute data</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
