@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account — EcoRoute</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <script src="../js/icons.js" defer></script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/store.js" defer></script>
+    <script src="../js/ui.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Top Brand Header -->
+      <header class="site-header">
+        <div class="site-header__auth-inner">
+          <a href="../index.html" class="brand-link focus-ring">
+            <img src="../assets/images/logo.png" alt="EcoRoute logo" class="brand-logo" />
+            <div class="brand-text">
+              <span class="text-title-md text-primary">EcoRoute</span>
+              <span class="text-label-sm text-secondary brand-tagline">
+                Every Journey. A Greener Choice.
+              </span>
+            </div>
+          </a>
+
+          <a href="login.html" class="btn btn--header-outline focus-ring">
+            <span>Log In</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="auth-main">
+        <div class="auth-wrap">
+          <section class="auth-card animate-enter">
+            <div class="stack-sm">
+              <h1 class="text-headline-lg--auth text-primary">Create Your Account</h1>
+              <p class="text-body-lg text-secondary">
+                Join EcoRoute and make every journey greener.
+              </p>
+            </div>
+
+            <form id="signup-form" action="commute-setup.html" class="stack-xl" novalidate>
+              <!-- Full Name -->
+              <label class="field">
+                <span class="text-label-md text-primary">Full Name</span>
+                <input
+                  id="signup-name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  placeholder="Maya Lin"
+                  class="input input--lg"
+                />
+              </label>
+
+              <!-- Email Address -->
+              <label class="field">
+                <span class="text-label-md text-primary">Email Address</span>
+                <input
+                  id="signup-email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="maya.lin@example.com"
+                  class="input input--lg"
+                />
+              </label>
+
+              <!-- Password -->
+              <label class="field">
+                <span class="text-label-md text-primary">Password</span>
+                <div class="input-wrap">
+                  <input
+                    id="signup-password"
+                    type="password"
+                    autocomplete="new-password"
+                    required
+                    placeholder="Create a password"
+                    class="input input--lg input--with-toggle"
+                  />
+                  <button
+                    type="button"
+                    data-toggle-target="signup-password"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                    class="password-toggle"
+                  >
+                    <i data-lucide="eye" class="icon-20" data-size="20"></i>
+                  </button>
+                </div>
+              </label>
+
+              <!-- Confirm Password -->
+              <label class="field">
+                <span class="text-label-md text-primary">Confirm Password</span>
+                <div class="input-wrap">
+                  <input
+                    id="signup-confirm-password"
+                    type="password"
+                    autocomplete="new-password"
+                    required
+                    placeholder="Re-enter your password"
+                    class="input input--lg input--with-toggle"
+                  />
+                  <button
+                    type="button"
+                    data-toggle-target="signup-confirm-password"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                    class="password-toggle"
+                  >
+                    <i data-lucide="eye" class="icon-20" data-size="20"></i>
+                  </button>
+                </div>
+              </label>
+
+              <!-- Terms and Conditions -->
+              <div class="field">
+                <label class="terms-row">
+                  <input id="signup-terms" type="checkbox" required class="checkbox mt-xs" />
+                  <span class="text-body-md text-secondary">
+                    I agree to the
+                    <span class="text-primary font-medium">Terms and Conditions</span>.
+                  </span>
+                </label>
+              </div>
+
+              <!-- Primary CTA -->
+              <button type="submit" class="btn btn--primary btn--lg btn--full">
+                <span>Create Account</span>
+              </button>
+            </form>
+
+            <div class="pt-xl divider-top text-center">
+              <p class="text-body-md text-secondary">
+                Already have an account?
+                <a href="login.html" class="text-label-md inline-link ml-xs focus-ring">
+                  <span>Log In.</span>
+                </a>
+              </p>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!-- Subtle Footer -->
+      <footer class="site-footer">
+        <div class="site-footer__auth-inner">
+          <span class="text-body-sm text-secondary">
+            EcoRoute · Smart Mobility &amp; Sustainable Commute Assistant
+          </span>
+          <span class="text-body-sm text-secondary">Every Journey. A Greener Choice.</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

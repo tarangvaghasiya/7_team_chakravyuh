@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Alerts — EcoRoute</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <script src="../js/icons.js" defer></script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/store.js" defer></script>
+    <script src="../js/ui.js" defer></script>
+    <script src="../js/alerts.js" defer></script>
+  </head>
+  <body>
+    <div id="alerts-page" class="app-shell">
+      <!-- Desktop Fixed Left Sidebar (240px) -->
+      <aside class="app-sidebar">
+        <div class="app-sidebar__brand">
+          <a href="../index.html" class="brand-link focus-ring">
+            <img src="../assets/images/logo.png" alt="EcoRoute logo" class="brand-logo" />
+            <div class="brand-text">
+              <span class="text-title-md text-primary">EcoRoute</span>
+              <span class="text-label-sm text-secondary">Smart Mobility</span>
+            </div>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="app-sidebar__nav">
+          <a href="dashboard.html" class="sidebar-link">
+            <i data-lucide="home" class="sidebar-link__icon" data-size="20"></i>
+            <span>Home</span>
+          </a>
+          <a href="transport-comparison.html" class="sidebar-link">
+            <i data-lucide="arrow-left-right" class="sidebar-link__icon" data-size="20"></i>
+            <span>Compare</span>
+          </a>
+          <a href="deal-of-the-day.html" class="sidebar-link">
+            <i data-lucide="leaf" class="sidebar-link__icon" data-size="20"></i>
+            <span>Deal of the Day</span>
+          </a>
+          <a
+            href="smart-alerts.html"
+            aria-current="page"
+            class="sidebar-link sidebar-link--split sidebar-link--active"
+          >
+            <span class="sidebar-link__left">
+              <i data-lucide="bell" class="sidebar-link__icon" data-size="20"></i>
+              <span>Alerts</span>
+            </span>
+            <span class="badge-numeric" data-alert-badge>4</span>
+          </a>
+          <a href="my-impact.html" class="sidebar-link">
+            <i data-lucide="trophy" class="sidebar-link__icon" data-size="20"></i>
+            <span>My Impact</span>
+          </a>
+          <a href="profile-edit.html" class="sidebar-link">
+            <i data-lucide="user" class="sidebar-link__icon" data-size="20"></i>
+            <span>Profile</span>
+          </a>
+        </nav>
+
+        <div class="app-sidebar__footer">
+          <a href="my-impact.html#profile" class="sidebar-user">
+            <img
+              data-user-avatar
+              src="https://lh3.googleusercontent.com/aida/ALJJyrCvRWV6wlE59g1etHoLYdd77z5nc6hYMXMxRzHfLhfb7Yz0k4ZmSvOK9FnlshdgWY3vf-nMuQttKjtRdpfI1ivxY6DnQvtaEBcBYXqYVIFXi4xiiLhlUKNcX2rymETGYGZTddeXkNM7mxSjjvy3V8JETTjZBMIyozvzO_JtOw3RaDKPwQ2rT2oxsy6GMfmcgu7tpfAB-qTku31TEcJ_drCsHzvcHJYKpYMEwUBTzzh66jwTHqv4u9W_kg"
+              alt="Maya Lin"
+              class="avatar avatar--sm"
+            />
+            <div class="sidebar-user__info">
+              <span class="text-label-md text-primary sidebar-user__name" data-user-name>
+                Maya Lin
+              </span>
+              <span class="text-label-sm text-secondary sidebar-user__mode" data-user-usual-mode>
+                Personal Bike · Usual
+              </span>
+            </div>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Content Column -->
+      <div class="app-main-wrap">
+        <header class="app-header">
+          <div class="container app-header__inner">
+            <div class="app-header__left">
+              <a href="../index.html" class="app-header__mobile-brand">
+                <img
+                  src="../assets/images/logo.png"
+                  alt="EcoRoute logo"
+                  class="brand-logo brand-logo--sm"
+                />
+                <span class="text-title-md text-primary">EcoRoute</span>
+              </a>
+              <span class="pill pill--neutral app-header__sample-pill">
+                Illustrative sample commute alerts
+              </span>
+            </div>
+
+            <div class="app-header__right">
+              <a
+                href="smart-alerts.html"
+                aria-label="Open Smart Alerts"
+                class="btn btn--icon btn--icon-active focus-ring"
+              >
+                <i data-lucide="bell" class="icon-20" data-size="20"></i>
+                <span class="badge-numeric badge-numeric--header" data-alert-badge>4</span>
+              </a>
+              <a
+                href="my-impact.html"
+                aria-label="Open Maya Lin profile"
+                class="header-profile-chip focus-ring"
+              >
+                <img
+                  data-user-avatar
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrCvRWV6wlE59g1etHoLYdd77z5nc6hYMXMxRzHfLhfb7Yz0k4ZmSvOK9FnlshdgWY3vf-nMuQttKjtRdpfI1ivxY6DnQvtaEBcBYXqYVIFXi4xiiLhlUKNcX2rymETGYGZTddeXkNM7mxSjjvy3V8JETTjZBMIyozvzO_JtOw3RaDKPwQ2rT2oxsy6GMfmcgu7tpfAB-qTku31TEcJ_drCsHzvcHJYKpYMEwUBTzzh66jwTHqv4u9W_kg"
+                  alt="Maya Lin"
+                  class="avatar avatar--xs"
+                />
+                <span
+                  class="text-label-md text-primary header-profile-chip__name"
+                  data-user-name
+                >
+                  Maya Lin
+                </span>
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <main class="app-main">
+          <section class="page-header-split animate-enter">
+            <div class="stack-xs">
+              <h1 class="text-headline-lg text-primary">Smart Alerts</h1>
+              <p class="text-body-lg text-secondary">
+                Timely updates across weather, traffic, transit, air quality, and carpool
+                opportunities.
+              </p>
+            </div>
+
+            <div class="row-wrap" role="group" aria-label="Filter alerts by category">
+              <button
+                type="button"
+                data-alert-category="all"
+                class="filter-pill filter-pill--active"
+                aria-pressed="true"
+              >
+                All (5)
+              </button>
+              <button type="button" data-alert-category="weather" class="filter-pill" aria-pressed="false">
+                Weather
+              </button>
+              <button type="button" data-alert-category="traffic" class="filter-pill" aria-pressed="false">
+                Traffic
+              </button>
+              <button type="button" data-alert-category="transit" class="filter-pill" aria-pressed="false">
+                Transit
+              </button>
+              <button type="button" data-alert-category="pollution" class="filter-pill" aria-pressed="false">
+                Pollution
+              </button>
+              <button type="button" data-alert-category="carpool" class="filter-pill" aria-pressed="false">
+                Carpool
+              </button>
+            </div>
+          </section>
+
+          <!-- Alert Cards Stack -->
+          <section id="alerts-list" class="stack-md" data-reveal></section>
+        </main>
+      </div>
+
+      <!-- Mobile Fixed Bottom Navigation -->
+      <nav aria-label="Mobile navigation" class="mobile-nav">
+        <div class="mobile-nav__grid">
+          <a href="dashboard.html" class="mobile-nav__item">
+            <i data-lucide="home" class="mobile-nav__icon" data-size="20"></i>
+            <span>Home</span>
+          </a>
+          <a href="transport-comparison.html" class="mobile-nav__item">
+            <i data-lucide="arrow-left-right" class="mobile-nav__icon" data-size="20"></i>
+            <span>Compare</span>
+          </a>
+          <a href="deal-of-the-day.html" class="mobile-nav__item">
+            <i data-lucide="leaf" class="mobile-nav__icon" data-size="20"></i>
+            <span>Deal</span>
+          </a>
+          <a
+            href="smart-alerts.html"
+            aria-current="page"
+            class="mobile-nav__item mobile-nav__item--active"
+          >
+            <i data-lucide="bell" class="mobile-nav__icon" data-size="20"></i>
+            <span>Alerts</span>
+          </a>
+          <a href="my-impact.html" class="mobile-nav__item">
+            <i data-lucide="user" class="mobile-nav__icon" data-size="20"></i>
+            <span>Profile</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </body>
+</html>

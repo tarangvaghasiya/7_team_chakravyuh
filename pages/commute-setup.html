@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commute Setup — EcoRoute</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <script src="../js/icons.js" defer></script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/store.js" defer></script>
+    <script src="../js/ui.js" defer></script>
+    <script src="../js/commute-setup.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Onboarding Header -->
+      <header class="site-header">
+        <div class="container container--narrow site-header__inner">
+          <a href="../index.html" class="brand-link focus-ring">
+            <img src="../assets/images/logo.png" alt="EcoRoute logo" class="brand-logo" />
+            <span class="text-title-md text-primary">EcoRoute</span>
+          </a>
+          <span class="pill pill--mint-flat">Commute Setup</span>
+        </div>
+      </header>
+
+      <main class="setup-main">
+        <div class="setup-container stack-2xl">
+          <div class="stack-sm">
+            <h1 class="text-headline-lg text-primary">Tell us about your daily commute</h1>
+            <p class="text-body-lg text-secondary">
+              We use your baseline route and priorities to compare alternatives when weather or
+              traffic shifts.
+            </p>
+          </div>
+
+          <form
+            id="commute-setup-form"
+            action="dashboard.html"
+            class="setup-card animate-enter"
+            novalidate
+          >
+            <!-- Route & Time Inputs -->
+            <div class="setup-routes-grid">
+              <label class="field field--compact">
+                <span class="text-label-md text-primary">Starting location</span>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <i data-lucide="map-pin" class="icon-16" data-size="16"></i>
+                  </span>
+                  <input
+                    id="commute-origin"
+                    type="text"
+                    value="Maple Creek, Oak St"
+                    placeholder="Enter starting location"
+                    required
+                    class="input input--with-icon"
+                  />
+                </div>
+              </label>
+
+              <label class="field field--compact">
+                <span class="text-label-md text-primary">Work destination</span>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <i data-lucide="map-pin" class="icon-16" data-size="16"></i>
+                  </span>
+                  <input
+                    id="commute-destination"
+                    type="text"
+                    value="Civic Center Studio, 4th Ave"
+                    placeholder="Enter work destination"
+                    required
+                    class="input input--with-icon"
+                  />
+                </div>
+              </label>
+            </div>
+
+            <div class="max-w-xs">
+              <label class="field field--compact">
+                <span class="text-label-md text-primary">Preferred departure time</span>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <i data-lucide="clock" class="icon-16" data-size="16"></i>
+                  </span>
+                  <input
+                    id="commute-departure"
+                    type="text"
+                    value="08:15 AM"
+                    placeholder="08:15 AM"
+                    required
+                    class="input input--with-icon tabular-nums"
+                  />
+                </div>
+              </label>
+            </div>
+
+            <!-- Usual Transportation Method -->
+            <fieldset class="stack-md">
+              <legend class="text-title-md text-primary mb-xs">Usual transportation method</legend>
+              <div class="setup-modes-grid">
+                <label class="radio-card">
+                  <input type="radio" name="usual_mode" value="walking" class="sr-only" />
+                  <span class="radio-card__tile">
+                    <i data-lucide="footprints" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Walking</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input type="radio" name="usual_mode" value="cycling" class="sr-only" />
+                  <span class="radio-card__tile">
+                    <i data-lucide="bike" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Cycling</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input type="radio" name="usual_mode" value="bus" class="sr-only" />
+                  <span class="radio-card__tile">
+                    <i data-lucide="bus" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Bus</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input type="radio" name="usual_mode" value="metro" class="sr-only" />
+                  <span class="radio-card__tile">
+                    <i data-lucide="train-front" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Metro</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input
+                    type="radio"
+                    name="usual_mode"
+                    value="personal-bike"
+                    checked
+                    class="sr-only"
+                  />
+                  <span class="radio-card__tile">
+                    <i data-lucide="bike" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Personal Bike</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input type="radio" name="usual_mode" value="car" class="sr-only" />
+                  <span class="radio-card__tile">
+                    <i data-lucide="car" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Car</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- What matters most -->
+            <fieldset class="stack-md">
+              <legend class="text-title-md text-primary mb-xs">What matters most to you?</legend>
+              <div class="setup-priority-grid">
+                <label class="radio-card">
+                  <input type="radio" name="priority" value="time" class="sr-only" />
+                  <span class="radio-card__tile radio-card__tile--wide">
+                    <i data-lucide="clock" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Save time</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input type="radio" name="priority" value="money" class="sr-only" />
+                  <span class="radio-card__tile radio-card__tile--wide">
+                    <i data-lucide="wallet" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Save money</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input type="radio" name="priority" value="pollution" checked class="sr-only" />
+                  <span class="radio-card__tile radio-card__tile--wide">
+                    <i data-lucide="leaf" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Reduce pollution</span>
+                  </span>
+                </label>
+
+                <label class="radio-card">
+                  <input type="radio" name="priority" value="comfort" class="sr-only" />
+                  <span class="radio-card__tile radio-card__tile--wide">
+                    <i data-lucide="cloud-sun" class="icon-20" data-size="20"></i>
+                    <span class="text-label-md">Physical comfort</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-actions-split">
+              <a href="../index.html" class="btn btn--secondary">
+                <span>Back</span>
+              </a>
+
+              <button type="submit" class="btn btn--primary btn--wide">
+                <span>Continue</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
